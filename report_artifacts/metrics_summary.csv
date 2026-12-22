@@ -1,0 +1,4 @@
+﻿tp,fp,tn,fn,accuracy,precision,recall,f1,fpr,model,avg_latency_ms,total_time_s,llm_direct_calls,llm_cache_hits,llm_suppressed_fp
+1671,63,254,12,0.9625,0.9637,0.9929,0.9781,0.1987,XGBoost (v1.0),0.0027,0.01,,,
+1286,7,310,397,0.798,0.9946,0.7641,0.8642,0.0221,Heuristics (Слой 1),0.0255,0.05,,,
+1107,5,312,576,0.7095,0.9955,0.6578,0.7921,0.0158,Hybrid + LLM (qwen2.5:3b),26.168,52.34,14.0,1279.0,181.0

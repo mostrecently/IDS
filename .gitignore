@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.idea/
+dataset/
+legacy_ml/
+*.pkl
+alerts.json
+alerts.json.tmp
+config.local.json
+instruction.json

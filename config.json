@@ -1,0 +1,41 @@
+{
+  "app": {
+    "interface": "",
+    "max_alerts_in_memory": 2000,
+    "alerts_file": "alerts.json",
+    "rules_file": "rules.json",
+    "dedup_window_sec": 30
+  },
+  "heuristics": {
+    "send_to_llm_score": 30,
+    "direct_alert_score": 25,
+    "port_scan_unique_ports": 15,
+    "port_scan_window_sec": 10,
+    "syn_flood_rate_per_sec": 40,
+    "udp_flood_rate_per_sec": 80,
+    "icmp_flood_rate_per_sec": 40,
+    "bruteforce_conn_threshold": 12,
+    "bruteforce_window_sec": 15,
+    "payload_entropy_threshold": 6.8,
+    "min_entropy_len": 48,
+    "flow_timeout_sec": 60,
+    "csv_min_pkts_for_dos": 8,
+    "csv_dos_pps_threshold": 500.0,
+    "csv_dos_bps_threshold": 250000.0,
+    "csv_bruteforce_max_duration_us": 5000000.0
+  },
+  "llm": {
+    "enabled": true,
+    "provider": "ollama",
+    "ollama_url": "http://localhost:11434",
+    "ollama_model": "qwen2.5:3b",
+    "disable_thinking": true,
+    "openai_url": "https://api.deepseek.com/v1/chat/completions",
+    "openai_model": "deepseek-chat",
+    "openai_api_key": "",
+    "timeout_sec": 60,
+    "cache_size": 256,
+    "cache_ttl_sec": 600,
+    "max_queue_size": 500
+  }
+}
